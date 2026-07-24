@@ -46,7 +46,7 @@ public class PlayerAmmo : MonoBehaviour
 
     void HandleReloadInput()
     {
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.R))
         {
             if (isReloading) return;
             if (currentAmmo == magazineSize) return;
