@@ -216,7 +216,7 @@ MonoBehaviour:
   currentAmmo: 0
   reloadTime: 2
   spreadAngle: 5
-  bulletDamage: 1
+  bulletDamage: 80
 --- !u!114 &-3147207854944389282
 MonoBehaviour:
   m_ObjectHideFlags: 0

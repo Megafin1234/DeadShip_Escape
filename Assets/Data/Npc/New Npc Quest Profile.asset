@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NpcQuestProfile
   npcId: npc_quest_001
   npcDisplayName: "\uB808\uD14C"
-  quest: {fileID: 11400000, guid: ad2059eb11abb164fa6cd40f222710c6, type: 2}
+  quest: {fileID: 11400000, guid: a100c215ccaf3ff4c86e54b9dbc68881, type: 2}
   defaultDialogue: "\uB2F9\uC2E0\uC774 \uC88B\uC740 \uC0AC\uB78C\uC774\uC5B4\uC11C
     \uB2E4\uD589\uC774\uC5D0\uC694."
   availableDialogue: "\uC548\uB4DC\uB85C\uC774\uB4DC\uB97C \uC5C6\uC5D0\uC8FC\uC2E4
@@ -22,5 +22,4 @@ MonoBehaviour:
   inProgressDialogue: "\uADF8\uB4E4\uC740 \uB300\uD654\uAC00 \uC548 \uD1B5\uD558\uB294
     \uC7A0\uC7AC\uC801 \uC704\uD611\uC774\uC5D0\uC694."
   readyToTurnInDialogue: "\uACE0\uB9C8\uC6CC\uC694. \uC81C\uAC8C \uAC74\uB124\uC8FC\uC138\uC694."
-  completeDialogue: "\uC5ED\uC2DC \uB2F9\uC2E0\uC774\uC5D0\uC694. \uC5EC\uAE30, \uB2F9\uC2E0\uC774
-    \uB098\uAC00\uC788\uB294 \uB3D9\uC548 \uC900\uBE44\uD588\uC5B4\uC694."
+  completeDialogue: "\uACE0\uB9C8\uC6CC\uC694. \uB355\uBD84\uC5D0 \uC880 \uB354 \uC548\uC804\uD574\uC84C\uB124\uC694."

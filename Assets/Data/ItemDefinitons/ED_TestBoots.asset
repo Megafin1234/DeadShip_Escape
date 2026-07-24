@@ -15,7 +15,7 @@ MonoBehaviour:
   itemId: equip_test_boots
   displayName: boots
   description: 
-  icon: {fileID: 0}
+  icon: {fileID: 1293641542, guid: 54ba9578ec4a0484089ae9b097f59e56, type: 3}
   worldPrefab: {fileID: 0}
   itemCategory: 4
   rarity: 0

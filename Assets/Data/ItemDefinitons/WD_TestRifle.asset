@@ -20,7 +20,7 @@ MonoBehaviour:
   icon: {fileID: 411951775, guid: 09874534ecbb2164eb68be272d36336d, type: 3}
   worldPrefab: {fileID: 0}
   itemCategory: 4
-  rarity: 3
+  rarity: 0
   sellPrice: 100
   weight: 3
   maxStack: 1

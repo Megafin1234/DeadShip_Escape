@@ -20,5 +20,5 @@ MonoBehaviour:
     targetId: material_steel_plate
     requiredAmount: 3
   rewards:
-  - rewardItemDefinitionId: material_steel_plate
+  - rewardItemDefinitionId: weapon_test_rifle
     amount: 1
