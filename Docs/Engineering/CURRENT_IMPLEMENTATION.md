@@ -60,7 +60,7 @@
 - 마우스 방향 회전: `PlayerController.RotateTowardMouse()`
 - Space 대시: `PlayerController.HandleDash()`
 - Mouse0 자동 사격: `PlayerShooter.Shoot()`
-- E 재장전: `PlayerAmmo.Update()`
+- R 재장전: `PlayerAmmo.Update()`
 - 플레이어 총알 생성과 적 피해: `Bullet.OnTriggerEnter()`
 - 공유 스쿼드 체력 피해: `PlayerHealth.TakeDamage()`
 - 플레이어가 공격한 적을 전투 컨텍스트에 기록: `PlayerCombatContext`

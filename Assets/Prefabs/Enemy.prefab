@@ -170,6 +170,7 @@ MonoBehaviour:
   maxStrafeInterval: 1.5
   strafeDecisionChance: 0.6
   maxStrafeDuration: 1.2
+  breakFeedbackColor: {r: 0, g: 0.75, b: 1, a: 1}
   hitFlashDuration: 0.1
 --- !u!114 &7000317622190519381
 MonoBehaviour:
@@ -186,6 +187,14 @@ MonoBehaviour:
   maxHealth: 50
   currentHealth: 0
   healthBarFill: {fileID: 6174576119506205711}
+  shieldType: 1
+  maxShieldHealth: 50
+  breakDuration: 3
+  breakDamageMultiplier: 1.5
+  breakStaggerDuration: 0.5
+  currentShieldHealth: 0
+  isBroken: 0
+  breakTimeRemaining: 0
   enemyQuestId: enemy_default
   enemyLootPrefab: {fileID: 3902985106715639876, guid: d8c2b8d68ac5e6340a67c7c104737e24, type: 3}
   lootDisplayName: "\uC804\uB9AC\uD488"

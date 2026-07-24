@@ -31,10 +31,12 @@ public class EnemyShooter : MonoBehaviour
     [SerializeField] private int bulletDamage = 1;
 
     private Transform player;
+    private EnemyHealth enemyHealth;
 
     void Start()
     {
         currentAmmo = magazineSize;
+        enemyHealth = GetComponent<EnemyHealth>();
 
         GameObject playerObject = GameObject.FindWithTag("Player");
         if (playerObject != null)
@@ -52,6 +54,7 @@ public class EnemyShooter : MonoBehaviour
 
     void TryShoot()
     {
+        if (enemyHealth != null && enemyHealth.IsBreakStaggered) return;
         if (player == null) return;
         if (isReloading) return;
 

@@ -32,6 +32,7 @@ public class Enemy : MonoBehaviour
 
     private Transform player;
     private EnemyShooter enemyShooter;
+    private EnemyHealth enemyHealth;
     private NavMeshAgent agent;
     private EnemyAlert enemyAlert;
 
@@ -58,6 +59,7 @@ public class Enemy : MonoBehaviour
     private Renderer enemyRenderer;
     private Color originalColor;
 
+    [SerializeField] private Color breakFeedbackColor = new Color(0f, 0.75f, 1f, 1f);
     public float hitFlashDuration = 0.1f;
     private float hitFlashTimer = 0f;
 
@@ -72,6 +74,7 @@ public class Enemy : MonoBehaviour
 
         // 필요한 컴포넌트 참조 확보
         enemyShooter = GetComponent<EnemyShooter>();
+        enemyHealth = GetComponent<EnemyHealth>();
         agent = GetComponent<NavMeshAgent>();
         enemyAlert = GetComponent<EnemyAlert>();
         enemyRenderer = GetComponentInChildren<Renderer>();
@@ -99,7 +102,15 @@ public class Enemy : MonoBehaviour
 
     void Update()
     {
+        HandleVisualFeedback();
+
         if (player == null || enemyShooter == null || agent == null) return;
+
+        if (enemyHealth != null && enemyHealth.IsBreakStaggered)
+        {
+            agent.isStopped = true;
+            return;
+        }
 
         // 1. 감지 여부 체크
         CheckDetection();
@@ -112,10 +123,6 @@ public class Enemy : MonoBehaviour
 
         // 4. 회전 처리
         HandleRotation();
-
-        //5. 피격처리
-        HandleHitFlash();
-        
     }
 
     void CheckDetection()
@@ -378,17 +385,26 @@ public class Enemy : MonoBehaviour
         }
     }
 
-    void HandleHitFlash()
+    void HandleVisualFeedback()
     {
+        if (enemyRenderer == null)
+            return;
+
         if (hitFlashTimer > 0f)
         {
             hitFlashTimer -= Time.deltaTime;
 
-            if (hitFlashTimer <= 0f && enemyRenderer != null)
+            if (hitFlashTimer > 0f)
             {
-                enemyRenderer.material.color = originalColor;
+                enemyRenderer.material.color = Color.white;
+                return;
             }
         }
+
+        enemyRenderer.material.color =
+            enemyHealth != null && enemyHealth.IsBroken
+                ? breakFeedbackColor
+                : originalColor;
     }
     public void TakeHit()
     {
@@ -420,8 +436,8 @@ public class Enemy : MonoBehaviour
     {
         if (enemyRenderer != null)
         {
-            enemyRenderer.material.color = Color.white;
             hitFlashTimer = hitFlashDuration;
+            enemyRenderer.material.color = Color.white;
         }
     }
 

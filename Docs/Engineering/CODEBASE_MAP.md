@@ -186,7 +186,7 @@
 - 이동: `PlayerController.Update()` — `Horizontal`, `Vertical`
 - 대시: `PlayerController.HandleDash()` — Space
 - 발사: `PlayerShooter.Shoot()` — Mouse0
-- 재장전: `PlayerAmmo.Update()` — E
+- 재장전: `PlayerAmmo.Update()` — R
 - 상호작용: `PlayerInteraction.Update()` — F
 - 퀵 슬롯: `QuickSlotInputController.Update()` — 1~4
 - 메뉴: `RaidOverlayUIController.Update()` — Tab/Escape
